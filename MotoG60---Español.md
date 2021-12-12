@@ -1,4 +1,4 @@
-# ¿Como instalar Android GSI 12 en el Moto g60?
+# ¿Cómo instalar Android GSI 12 en el Moto g60?
 
 **Descargo de Responsabilidad**
 La wiki tiene como objetivo orientarte a instalar Android GSI 12 en tu Moto G60 pero no yo no hago responsable si obtienes un ladrillo.
@@ -14,7 +14,8 @@ Se cuidadoso con los pasos.
 5. Descargar **Moto_Flash_Tool**
 6. Ordenar carpeta
 7. Desbloqueo del gestor de arranque
-8. Instalación de Android GSI
+8. Instalar última versión del firmware
+9. Instalación de Android GSI
 
 ## Descargar Firmware
 
@@ -83,7 +84,7 @@ $ platform-tools/fastboot #complemento
 
 ## Instalar última versión del firmware con Moto Flash Tool
 
-# Windows
+- Windows
 Dentro de `AndroidGSI` abrir CMD 
 
 ```sh
@@ -99,7 +100,7 @@ AndroidGSI> cd moto_flash_tool_windows
 AndroidGSI> .\moto_flash_tool-win.exe
 ```
 
-# Linux
+- Linux
 Dentro de `AndroidGSI` abrir terminal 
 
 ```sh
@@ -108,6 +109,8 @@ $ cd moto_flash_tool_linux
 $ ./moto_flash_tool-linux
 ```
 
+- ¿Comó usar MotoFlashTool?
+
 [[https://github.com/arteaprogramar/MotoG60_AndroidGSI/blob/main/ss/ss4.PNG|alt=MotoTool]]
 
 - Conecte su dispositivo en Android (con depuración USB habilitada) o en modo cargador de arranque
@@ -115,3 +118,46 @@ $ ./moto_flash_tool-linux
 - Utilice el firmware Flash del menú principal para iniciar el proceso flash seleccionando una carpeta si el firmware ya está descomprimido o un archivo de firmware para iniciar el proceso de descompresión y flash
 
 [[https://github.com/arteaprogramar/MotoG60_AndroidGSI/blob/main/ss/ss5.PNG|alt=MotoTool]]
+
+- Reiniciar Moto G60
+
+Nota: Desconectar MotoG60 después de `MotoFlashTool` pregunte sobre eliminar datos del usuario y usted seleccione aceptar.
+
+## ¿Cómo instalar Android GSI en el Moto G60?
+
+Asegúrese de contar con una imagen del Sistema Android con arquitectura ARM64 con partición dinámica AB `system-arm64-ab.img`.
+
+- Ir a `AndroidGSI` 
+- Descargar `product_gsi.img` [Download](https://github.com/arteaprogramar/MotoG60_AndroidGSI/raw/main/ss/product_gsi.img) y copiarlo en `AndroidGSI > system_gsi`
+- Conecte su dispositivo en Android (con depuración USB habilitada) o en modo cargador de arranque
+
+Windows
+- Abrir CMD
+
+```sh
+AndroidGSI> cd system_gsi
+AndroidGSI> .\platform-tools\adb reboot bootloader
+AndroidGSI> .\platform-tools\fastboot --set-active=a
+AndroidGSI> .\platform-tools\fastboot reboot fastboot
+AndroidGSI> .\platform-tools\fastboot flash product product_gsi.img
+AndroidGSI> .\platform-tools\fastboot flash system filename.img
+AndroidGSI> .\platform-tools\fastboot erase userdata
+AndroidGSI> .\platform-tools\fastboot reboot
+```
+
+Linux
+- Abrir terminal
+
+```sh
+$ su
+$ cd system_gsi
+$ platform-tools/adb reboot bootloader
+$ platform-tools/fastboot --set-active=a
+$ platform-tools/fastboot reboot fastboot
+$ platform-tools/fastboot flash product product_gsi.img
+$ platform-tools/fastboot flash system filename.img
+$ platform-tools/fastboot erase userdata
+$ platform-tools/fastboot reboot
+```
+
+Nota: El primer inicio tarda apróximamente 3-4 minutos, además es posible que la pantalla parpadeé, si ese es su caso solo reinicie el telefono (apagar y prender).
