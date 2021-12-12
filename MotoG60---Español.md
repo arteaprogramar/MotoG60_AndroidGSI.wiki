@@ -49,8 +49,6 @@ Descomprima `platform-tools.zip`, `moto_flash_tool_os_v0.x.y.zip` y la GSI `syst
 
 Genere una carpeta en la ubicación de su preferencia con un cualquier nombre ejemplo `AndroidGSI`.
 Dentro de `AndroidGSI` pegue las carpetas descomprimidas `platform-tools` y `moto_flash_tool_os`, además genere una nueva carpeta `system_gsi` donde pegará el archivo `system-arm64-ab.img`.
+Por último, agregue el archivo sin descomprimir del firmware a la ruta `AndroidGSI > moto_flash_tool_os > firmware `
 
-> AndroidGSI
->> platform-tools
->> moto_flash_tool_os
->> system_gsi
+[[https://github.com/arteaprogramar/MotoG60_AndroidGSI/blob/main/ss/ss2.PNG|alt=Structure]]
