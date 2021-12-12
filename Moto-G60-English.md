@@ -46,6 +46,7 @@ Go to [AOSP 12.0] (https://github.com/phhusson/treble_experimentations/releases)
 `Moto_Flash_Tool` is a tool for Windows or Linux that aims to flash our firmware. Download the latest version
 
 [MotoFlashTool - Windows](https://androidfilehost.com/?fid=2188818919693746287)
+
 [MotoFlashTool - Linux](https://androidfilehost.com/?fid=2188818919693746288)
 
 ## Sort folders
