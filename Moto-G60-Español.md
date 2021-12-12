@@ -26,7 +26,9 @@ Descarga último firmware correspondiente a tu canal de software.
 ## Descargar Platform Tools
 
 Descargar la última versión de `platform-tools` según el sistema operativo de tu ordenador.
+
 [Linux](https://dl.google.com/android/repository/platform-tools-latest-linux.zip)
+
 [Windows](https://dl.google.com/android/repository/platform-tools-latest-windows.zip)
 
 ## Descargar Android GSI File
@@ -41,7 +43,9 @@ Ve a [AOSP 12.0](https://github.com/phhusson/treble_experimentations/releases) y
 ## Descargar Moto Flash Tool de Vachounet
 
 `Moto_Flash_Tool` es una herramienta para Windows o Linux que tiene como objetivo flashear el firmware de nuestro. Descargar la última versión
+
 [MotoFlashTool - Windows](https://androidfilehost.com/?fid=2188818919693746287)
+
 [MotoFlashTool - Linux](https://androidfilehost.com/?fid=2188818919693746288)
 
 
