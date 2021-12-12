@@ -60,11 +60,56 @@ En Windows:
 - Necesitas instalar [Motorola_Mobile_Drivers_64bit](https://motorola-global-portal.custhelp.com/euf/assets/downloads/Motorola_Mobile_Drivers_64bit.msi)
 - Seguir las instrucciones de [Motorola Unlock your Bootloader](https://motorola-global-portal.custhelp.com/app/standalone/bootloader/unlock-your-device-a)
 
+En Linux:
+- Seguir las instrucciones de [Motorola Unlock your Bootloader](https://motorola-global-portal.custhelp.com/app/standalone/bootloader/unlock-your-device-a)
+
 [[https://github.com/arteaprogramar/MotoG60_AndroidGSI/blob/main/ss/ss3.PNG|alt=Structure]]
+
+**Nota**
 
 - Para ejecutar los comando es necesario abrir CMD en la ruta donde se creo `AndroidGSI`
 
 ```sh
+
+# Windows
 .\platform-tools\adb #complemento
 .\platform-tools\fastboot #complemento
+
+# Linux
+$ su
+$ platform-tools/adb #complemento
+$ platform-tools/fastboot #complemento
 ```
+
+## Instalar última versión del firmware con Moto Flash Tool
+
+# Windows
+Dentro de `AndroidGSI` abrir CMD 
+
+```sh
+AndroidGSI> dir
+
+# 12/12/2021  12:47 p. m.    <DIR>          .
+# 12/12/2021  12:47 p. m.    <DIR>          ..
+# 03/03/2021  04:52 a. m.    <DIR>          moto_flash_tool_windows
+# 12/12/2021  12:46 p. m.    <DIR>          platform-tools
+# 12/12/2021  12:48 p. m.    <DIR>          system_gsi
+
+AndroidGSI> cd moto_flash_tool_windows
+AndroidGSI> .\moto_flash_tool-win.exe
+```
+
+# Linux
+Dentro de `AndroidGSI` abrir terminal 
+
+```sh
+$ su
+$ cd moto_flash_tool_linux
+$ ./moto_flash_tool-linux
+```
+
+[[https://github.com/arteaprogramar/MotoG60_AndroidGSI/blob/main/ss/ss4.jpg|alt=MotoTool]]
+
+- Conecte su dispositivo en Android (con depuración USB habilitada) o en modo cargador de arranque
+- Ponga cualquier firmware existente que ya haya descargado en la carpeta de firmware.
+- Utilice el firmware Flash del menú principal para iniciar el proceso flash seleccionando una carpeta si el firmware ya está descomprimido o un archivo de firmware para iniciar el proceso de descompresión y flash
