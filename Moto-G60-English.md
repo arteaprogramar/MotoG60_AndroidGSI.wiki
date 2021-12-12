@@ -123,7 +123,7 @@ $ ./moto_flash_tool-linux
 
 - Put any existing firmwares you may already have downloaded in the firmware folder or use the Check firmwares for my device from main menu to download one
 
--Use Flash firmware from main menu to start flash process by selected a folder if firmware is already unpack or a firmware file to start unpack and flash process
+- Use Flash firmware from main menu to start flash process by selected a folder if firmware is already unpack or a firmware file to start unpack and flash process
 
 [[https://github.com/arteaprogramar/MotoG60_AndroidGSI/blob/main/ss/ss5.PNG|alt=MotoTool]]
 
