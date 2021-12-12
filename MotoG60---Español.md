@@ -1,6 +1,7 @@
 # ¿Cómo instalar Android GSI 12 en el Moto g60?
 
 **Descargo de Responsabilidad**
+
 La wiki tiene como objetivo orientarte a instalar Android GSI 12 en tu Moto G60 pero no yo no hago responsable si obtienes un ladrillo.
 Se requiere conocimiento previo sobre instalación de ROM Personalizadas y demás.
 Se cuidadoso con los pasos.
