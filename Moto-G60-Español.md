@@ -122,7 +122,7 @@ $ ./moto_flash_tool-linux
 
 - Reiniciar Moto G60
 
-Nota: Desconectar MotoG60 después de `MotoFlashTool` pregunte sobre eliminar datos del usuario y usted seleccione aceptar.
+Nota: Desconectar MotoG60 después de que `MotoFlashTool` pregunte sobre eliminar datos del usuario y usted seleccione aceptar.
 
 ## ¿Cómo instalar Android GSI en el Moto G60?
 
