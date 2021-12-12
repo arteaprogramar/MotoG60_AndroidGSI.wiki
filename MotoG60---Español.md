@@ -35,3 +35,22 @@ Ve a [AOSP 12.0](https://github.com/phhusson/treble_experimentations/releases) y
 **Nota: Moto G60 es un dispositivo con arquitectura ARM64 con partición dinámica AB, por lo tanto las GSI deben tener un nombre similar a system-arm64-ab.img.xz**
 
 [[https://github.com/arteaprogramar/MotoG60_AndroidGSI/blob/main/ss/ss1.PNG|alt=AOSP Release]]
+
+## Descargar Moto Flash Tool de Vachounet
+
+`Moto_Flash_Tool` es una herramienta para Windows o Linux que tiene como objetivo flashear el firmware de nuestro. Descargar la última versión
+[MotoFlashTool - Windows](https://androidfilehost.com/?fid=2188818919693746287)
+[MotoFlashTool - Linux](https://androidfilehost.com/?fid=2188818919693746288)
+
+
+## Ordenar carpetas
+
+Descomprima `platform-tools.zip`, `moto_flash_tool_os_v0.x.y.zip` y la GSI `system-arm64-ab.img.xz`
+
+Genere una carpeta en la ubicación de su preferencia con un cualquier nombre ejemplo `AndroidGSI`.
+Dentro de `AndroidGSI` pegue las carpetas descomprimidas `platform-tools` y `moto_flash_tool_os`, además genere una nueva carpeta `system_gsi` donde pegará el archivo `system-arm64-ab.img`.
+
+> AndroidGSI
+>> platform-tools
+>> moto_flash_tool_os
+>> system_gsi
