@@ -57,3 +57,114 @@ Inside `AndroidGSI` paste the unzipped `platform-tools` and `moto_flash_tool_os`
 Finally, add the unzipped firmware file to the path `AndroidGSI> moto_flash_tool_os> firmware`
 
 [[https://github.com/arteaprogramar/MotoG60_AndroidGSI/blob/main/ss/ss2.PNG|alt=Structure]]
+
+## Unlock Bootloader
+
+On Windows:
+- You need to install [Motorola_Mobile_Drivers_64bit] (https://motorola-global-portal.custhelp.com/euf/assets/downloads/Motorola_Mobile_Drivers_64bit.msi)
+- Follow the instructions of [Motorola Unlock your Bootloader] (https://motorola-global-portal.custhelp.com/app/standalone/bootloader/unlock-your-device-a)
+
+On Linux:
+- Follow the instructions of [Motorola Unlock your Bootloader] (https://motorola-global-portal.custhelp.com/app/standalone/bootloader/unlock-your-device-a)
+
+[[https://github.com/arteaprogramar/MotoG60_AndroidGSI/blob/main/ss/ss3.PNG|alt=Structure]]
+
+**Note**
+
+- To execute commands it's necessary to open CMD in the path `AndroidGSI`
+
+```sh
+
+# Windows
+.\platform-tools\adb #complemento
+.\platform-tools\fastboot #complemento
+
+# Linux
+$ su
+$ platform-tools/adb #complemento
+$ platform-tools/fastboot #complemento
+```
+
+## Install latest version of firmware with Moto Flash Tool
+
+- Windows
+Inside `AndroidGSI` open CMD
+
+```sh
+AndroidGSI> dir
+
+# 12/12/2021  12:47 p. m.    <DIR>          .
+# 12/12/2021  12:47 p. m.    <DIR>          ..
+# 03/03/2021  04:52 a. m.    <DIR>          moto_flash_tool_windows
+# 12/12/2021  12:46 p. m.    <DIR>          platform-tools
+# 12/12/2021  12:48 p. m.    <DIR>          system_gsi
+
+AndroidGSI> cd moto_flash_tool_windows
+AndroidGSI> .\moto_flash_tool-win.exe
+```
+
+- Linux
+Dentro de `AndroidGSI` abrir terminal 
+
+```sh
+$ su
+$ cd moto_flash_tool_linux
+$ ./moto_flash_tool-linux
+```
+
+- How to use MotoFlashTool?
+
+[[https://github.com/arteaprogramar/MotoG60_AndroidGSI/blob/main/ss/ss4.PNG|alt=MotoTool]]
+
+- Connect your device in Android (with USB debugging enabled) or in bootloader mode
+
+- Launch the tool
+
+- Put any existing firmwares you may already have downloaded in the firmware folder or use the Check firmwares for my device from main menu to download one
+
+-Use Flash firmware from main menu to start flash process by selected a folder if firmware is already unpack or a firmware file to start unpack and flash process
+
+[[https://github.com/arteaprogramar/MotoG60_AndroidGSI/blob/main/ss/ss5.PNG|alt=MotoTool]]
+
+- Restart Moto G60
+
+**Note: Disconnect Moto G60 after `MotoFlashTool` asks about deleting user data and you select ok.**
+
+## How to install Android GSI on Moto G60?
+
+Make sure you have an ARM64 architecture Android System image with AB dynamic partition `system-arm64-ab.img`.
+
+- Go to `AndroidGSI`
+- Download `product_gsi.img` [Download] (https://github.com/arteaprogramar/MotoG60_AndroidGSI/raw/main/ss/product_gsi.img) and copy to` AndroidGSI> system_gsi`
+- Connect your device in Android (with USB debugging enabled) or in bootloader mode
+
+Windows
+- CMD
+
+```sh
+AndroidGSI> cd system_gsi
+AndroidGSI> .\platform-tools\adb reboot bootloader
+AndroidGSI> .\platform-tools\fastboot --set-active=a
+AndroidGSI> .\platform-tools\fastboot reboot fastboot
+AndroidGSI> .\platform-tools\fastboot flash product product_gsi.img
+AndroidGSI> .\platform-tools\fastboot flash system filename.img
+AndroidGSI> .\platform-tools\fastboot erase userdata
+AndroidGSI> .\platform-tools\fastboot reboot
+```
+
+Linux
+- Terminal
+
+```sh
+$ su
+$ cd system_gsi
+$ platform-tools/adb reboot bootloader
+$ platform-tools/fastboot --set-active=a
+$ platform-tools/fastboot reboot fastboot
+$ platform-tools/fastboot flash product product_gsi.img
+$ platform-tools/fastboot flash system filename.img
+$ platform-tools/fastboot erase userdata
+$ platform-tools/fastboot reboot
+```
+
+Note: The first start takes approximately 3-4 minutes, it's possible that the screen flashed, if is your case just restart the phone (turn off and turn on).
