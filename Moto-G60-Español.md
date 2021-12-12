@@ -141,13 +141,13 @@ Windows
 
 ```sh
 AndroidGSI> cd system_gsi
-AndroidGSI> .\platform-tools\adb reboot bootloader
-AndroidGSI> .\platform-tools\fastboot --set-active=a
-AndroidGSI> .\platform-tools\fastboot reboot fastboot
-AndroidGSI> .\platform-tools\fastboot flash product product_gsi.img
-AndroidGSI> .\platform-tools\fastboot flash system filename.img
-AndroidGSI> .\platform-tools\fastboot erase userdata
-AndroidGSI> .\platform-tools\fastboot reboot
+system_gsi> ..\platform-tools\adb reboot bootloader
+system_gsi> ..\platform-tools\fastboot --set-active=a
+system_gsi> ..\platform-tools\fastboot reboot fastboot
+system_gsi> ..\platform-tools\fastboot flash product product_gsi.img
+system_gsi> ..\platform-tools\fastboot flash system filename.img
+system_gsi> ..\platform-tools\fastboot erase userdata
+system_gsi> ..\platform-tools\fastboot reboot
 ```
 
 Linux
@@ -156,13 +156,13 @@ Linux
 ```sh
 $ su
 $ cd system_gsi
-$ platform-tools/adb reboot bootloader
-$ platform-tools/fastboot --set-active=a
-$ platform-tools/fastboot reboot fastboot
-$ platform-tools/fastboot flash product product_gsi.img
-$ platform-tools/fastboot flash system filename.img
-$ platform-tools/fastboot erase userdata
-$ platform-tools/fastboot reboot
+$ ../platform-tools/adb reboot bootloader
+$ ../platform-tools/fastboot --set-active=a
+$ ../platform-tools/fastboot reboot fastboot
+$ ../platform-tools/fastboot flash product product_gsi.img
+$ ../platform-tools/fastboot flash system filename.img
+$ ../platform-tools/fastboot erase userdata
+$ ../platform-tools/fastboot reboot
 ```
 
 Nota: El primer inicio tarda aproximadamente 3-4 minutos, además es posible que la pantalla parpadeé, si ese es su caso solo reinicie el teléfono (apagar y prender).
