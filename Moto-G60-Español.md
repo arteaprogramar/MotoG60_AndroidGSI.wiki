@@ -110,7 +110,7 @@ $ cd moto_flash_tool_linux
 $ ./moto_flash_tool-linux
 ```
 
-- ¿Comó usar MotoFlashTool?
+- ¿Cómo usar MotoFlashTool?
 
 [[https://github.com/arteaprogramar/MotoG60_AndroidGSI/blob/main/ss/ss4.PNG|alt=MotoTool]]
 
@@ -122,7 +122,7 @@ $ ./moto_flash_tool-linux
 
 - Reiniciar Moto G60
 
-Nota: Desconectar MotoG60 después de que `MotoFlashTool` pregunte sobre eliminar datos del usuario y usted seleccione aceptar.
+**Nota: Desconectar MotoG60 después de que `MotoFlashTool` pregunte sobre eliminar datos del usuario y usted seleccione aceptar.**
 
 ## ¿Cómo instalar Android GSI en el Moto G60?
 
@@ -161,4 +161,4 @@ $ platform-tools/fastboot erase userdata
 $ platform-tools/fastboot reboot
 ```
 
-Nota: El primer inicio tarda apróximamente 3-4 minutos, además es posible que la pantalla parpadeé, si ese es su caso solo reinicie el telefono (apagar y prender).
+Nota: El primer inicio tarda aproximadamente 3-4 minutos, además es posible que la pantalla parpadeé, si ese es su caso solo reinicie el teléfono (apagar y prender).
