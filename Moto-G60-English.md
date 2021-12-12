@@ -28,6 +28,7 @@ Download latest firmware corresponding to your software channel.
 Download latest version of `platform-tools` according to your computer's operating system.
 
 [Linux](https://dl.google.com/android/repository/platform-tools-latest-linux.zip)
+
 [Windows](https://dl.google.com/android/repository/platform-tools-latest-windows.zip)
 
 ## Download Android GSI File
