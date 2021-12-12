@@ -77,13 +77,13 @@ On Linux:
 ```sh
 
 # Windows
-.\platform-tools\adb #complemento
-.\platform-tools\fastboot #complemento
+..\platform-tools\adb #complemento
+..\platform-tools\fastboot #complemento
 
 # Linux
 $ su
-$ platform-tools/adb #complemento
-$ platform-tools/fastboot #complemento
+$ ../platform-tools/adb #complemento
+$ ../platform-tools/fastboot #complemento
 ```
 
 ## Install latest version of firmware with Moto Flash Tool
@@ -144,13 +144,13 @@ Windows
 
 ```sh
 AndroidGSI> cd system_gsi
-AndroidGSI> .\platform-tools\adb reboot bootloader
-AndroidGSI> .\platform-tools\fastboot --set-active=a
-AndroidGSI> .\platform-tools\fastboot reboot fastboot
-AndroidGSI> .\platform-tools\fastboot flash product product_gsi.img
-AndroidGSI> .\platform-tools\fastboot flash system filename.img
-AndroidGSI> .\platform-tools\fastboot erase userdata
-AndroidGSI> .\platform-tools\fastboot reboot
+AndroidGSI> ..\platform-tools\adb reboot bootloader
+AndroidGSI> ..\platform-tools\fastboot --set-active=a
+AndroidGSI> ..\platform-tools\fastboot reboot fastboot
+AndroidGSI> ..\platform-tools\fastboot flash product product_gsi.img
+AndroidGSI> ..\platform-tools\fastboot flash system filename.img
+AndroidGSI> ..\platform-tools\fastboot erase userdata
+AndroidGSI> ..\platform-tools\fastboot reboot
 ```
 
 Linux
@@ -159,13 +159,13 @@ Linux
 ```sh
 $ su
 $ cd system_gsi
-$ platform-tools/adb reboot bootloader
-$ platform-tools/fastboot --set-active=a
-$ platform-tools/fastboot reboot fastboot
-$ platform-tools/fastboot flash product product_gsi.img
-$ platform-tools/fastboot flash system filename.img
-$ platform-tools/fastboot erase userdata
-$ platform-tools/fastboot reboot
+$ ../platform-tools/adb reboot bootloader
+$ ../platform-tools/fastboot --set-active=a
+$ ../platform-tools/fastboot reboot fastboot
+$ ../platform-tools/fastboot flash product product_gsi.img
+$ ../platform-tools/fastboot flash system filename.img
+$ ../platform-tools/fastboot erase userdata
+$ ../platform-tools/fastboot reboot
 ```
 
 Note: The first start takes approximately 3-4 minutes, it's possible that the screen flashed, if is your case just restart the phone (turn off and turn on).
