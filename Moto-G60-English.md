@@ -77,13 +77,13 @@ On Linux:
 ```sh
 
 # Windows
-..\platform-tools\adb #complemento
-..\platform-tools\fastboot #complemento
+.\platform-tools\adb #complemento
+.\platform-tools\fastboot #complemento
 
 # Linux
 $ su
-$ ../platform-tools/adb #complemento
-$ ../platform-tools/fastboot #complemento
+$ platform-tools/adb #complemento
+$ platform-tools/fastboot #complemento
 ```
 
 ## Install latest version of firmware with Moto Flash Tool
@@ -144,13 +144,13 @@ Windows
 
 ```sh
 AndroidGSI> cd system_gsi
-AndroidGSI> ..\platform-tools\adb reboot bootloader
-AndroidGSI> ..\platform-tools\fastboot --set-active=a
-AndroidGSI> ..\platform-tools\fastboot reboot fastboot
-AndroidGSI> ..\platform-tools\fastboot flash product product_gsi.img
-AndroidGSI> ..\platform-tools\fastboot flash system filename.img
-AndroidGSI> ..\platform-tools\fastboot erase userdata
-AndroidGSI> ..\platform-tools\fastboot reboot
+system_gsi> ..\platform-tools\adb reboot bootloader
+system_gsi> ..\platform-tools\fastboot --set-active=a
+system_gsi> ..\platform-tools\fastboot reboot fastboot
+system_gsi> ..\platform-tools\fastboot flash product product_gsi.img
+system_gsi> ..\platform-tools\fastboot flash system filename.img
+system_gsi> ..\platform-tools\fastboot erase userdata
+system_gsi> ..\platform-tools\fastboot reboot
 ```
 
 Linux
