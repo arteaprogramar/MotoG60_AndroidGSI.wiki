@@ -108,8 +108,10 @@ $ cd moto_flash_tool_linux
 $ ./moto_flash_tool-linux
 ```
 
-[[https://github.com/arteaprogramar/MotoG60_AndroidGSI/blob/main/ss/ss4.jpg|alt=MotoTool]]
+[[https://github.com/arteaprogramar/MotoG60_AndroidGSI/blob/main/ss/ss4.PNG|alt=MotoTool]]
 
 - Conecte su dispositivo en Android (con depuración USB habilitada) o en modo cargador de arranque
 - Ponga cualquier firmware existente que ya haya descargado en la carpeta de firmware.
 - Utilice el firmware Flash del menú principal para iniciar el proceso flash seleccionando una carpeta si el firmware ya está descomprimido o un archivo de firmware para iniciar el proceso de descompresión y flash
+
+[[https://github.com/arteaprogramar/MotoG60_AndroidGSI/blob/main/ss/ss5.PNG|alt=MotoTool]]
