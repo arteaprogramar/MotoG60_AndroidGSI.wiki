@@ -52,3 +52,19 @@ Dentro de `AndroidGSI` pegue las carpetas descomprimidas `platform-tools` y `mot
 Por último, agregue el archivo sin descomprimir del firmware a la ruta `AndroidGSI > moto_flash_tool_os > firmware `
 
 [[https://github.com/arteaprogramar/MotoG60_AndroidGSI/blob/main/ss/ss2.PNG|alt=Structure]]
+
+
+## Desbloquear Bootloader
+
+En Windows:
+- Necesitas instalar [Motorola_Mobile_Drivers_64bit](https://motorola-global-portal.custhelp.com/euf/assets/downloads/Motorola_Mobile_Drivers_64bit.msi)
+- Seguir las instrucciones de [Motorola Unlock your Bootloader](https://motorola-global-portal.custhelp.com/app/standalone/bootloader/unlock-your-device-a)
+
+[[https://github.com/arteaprogramar/MotoG60_AndroidGSI/blob/main/ss/ss3.PNG|alt=Structure]]
+
+- Para ejecutar los comando es necesario abrir CMD en la ruta donde se creo `AndroidGSI`
+
+```sh
+.\platform-tools\adb #complemento
+.\platform-tools\fastboot #complemento
+```
