@@ -31,6 +31,7 @@ Descargar la última versión de `platform-tools` según el sistema operativo de
 
 En lo personal recomiendo descargar la versión `system-squeak-arm64-ab-vndklite-gapps-secure.img.xz`.
 Ve a [AOSP 12.0](https://github.com/phhusson/treble_experimentations/releases) y descarga la versión de tu preferencia.
+
 **Nota: Moto G60 es un dispositivo con arquitectura ARM64 con partición dinámica AB, por lo tanto las GSI deben tener un nombre similar a system-arm64-ab.img.xz**
 
 ![https://github.com/arteaprogramar/MotoG60_AndroidGSI/blob/main/ss/s1.PNG](AOSP Release)
